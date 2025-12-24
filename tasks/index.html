@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps Student Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+            color: #1e293b;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #020617;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            border-left: 5px solid #38bdf8;
+            padding-left: 10px;
+            color: #0f172a;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #020617;
+            color: #cbd5f5;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hi, I'm Ruchitha 👋</h1>
+    <p>DevOps Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a DevOps student passionate about automation, cloud computing,
+            and building reliable CI/CD pipelines. I enjoy learning modern tools
+            and best practices in DevOps engineering.
+        </p>
+    </div>
+
+    <div class="card" id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Linux & Shell Scripting</li>
+            <li>Git & GitHub</li>
+            <li>Docker</li>
+            <li>Jenkins (CI/CD)</li>
+            <li>AWS Basics</li>
+        </ul>
+    </div>
+
+    <div class="card" id="projects">
+        <h2>Projects</h2>
+        <p>
+            🚀 CI/CD Pipeline using Jenkins<br>
+            🐳 Dockerized Web Application<br>
+            ☁ AWS EC2 Deployment
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Ruchitha | DevOps Student
+</footer>
+
+</body>
+</html>
